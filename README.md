@@ -1,6 +1,7 @@
 # Olá, eu sou o Guilherme! 👋
 - 🎓 Estudante de Análise e Desenvolvimento de Sistemas
-- 💻 Desenvolvedor em formação com foco em backend e Dados 🐍 Estudando Python, APIs e Banco de Dados
+- 💻 Desenvolvedor em formação com foco em backend e Dados
+- 🐍 Estudando Python, APIs e Banco de Dados
 - 🚀 Em busca de uma oportunidade de estágio em TI
 
 # 🛠️ Tecnologias e Ferramentas
